@@ -14,6 +14,14 @@
          "jobname":"HelloGit-3",
          "gitrepo":"https://github.com/githubtraining/hellogitworld",
          "description":"HelloGit Repo #3 - this is my change on this job only "
+      },
+      {
+         "jobname":"nodejsDemoRepo",
+         "gitrepo":"https://github.com/nirkoren/pipeline-demo",
+         "description":"this is a demo job"
       }
+
+
+      
    ]
 }
