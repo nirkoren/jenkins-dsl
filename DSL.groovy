@@ -16,6 +16,9 @@ void createPipeline(it) {
         parameters {
             choiceParam('Gender', ['Female (default)', 'Male', 'Not sure'])
         }
+        triggers {
+            scm('* * * * *')
+        }
         definition {
             cpsScm {
                 scm {
